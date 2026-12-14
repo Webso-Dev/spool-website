@@ -127,12 +127,12 @@ page('what-we-maintain.html','What we maintain','The kinds of maintenance Spool 
 page('how-it-works.html','How it works','What happens when Spool takes over the maintenance of your custom software. How work is found, done within the limits you set, and written down.',
  'From a problem to production, without a meeting','Spool finds the maintenance work, does it, and writes down what it did. Here is what that looks like from your side.',
  slab('Six steps, the same for every change','Spool does these on its own. A person steps in only where you have said one should.',[
-  ('It finds the work','Spool watches for new versions, API changes, security vulnerabilities and errors in production. Your team can send requests too.'),
-  ('It plans the change','Each ticket gets a plan before any code is written. Security vulnerabilities go to the front of the queue.'),
-  ('It builds and tests','The change is made in your repository and run against your tests.'),
-  ('It checks against your limits','You decide what can go live on its own. Anything else waits for a Spool engineer or for your approval.'),
-  ('It goes live','The change is deployed to production through your own pipeline and cloud accounts.'),
-  ('It is written down','A changelog entry, a decision record and an audit trail are added to your repository.')])
+  ('Finds the work','Spool watches for new versions, API changes, security vulnerabilities and errors in production. Your team can send requests too.'),
+  ('Plans the change','Each ticket gets a plan before any code is written. Security vulnerabilities go to the front of the queue.'),
+  ('Builds and tests','The change is made in your repository and run against your tests.'),
+  ('Checks against your limits','You decide what can go live on its own. Anything else waits for a Spool engineer or for your approval.'),
+  ('Goes live','The change is deployed to production through your own pipeline and cloud accounts.'),
+  ('Written down','A changelog entry, a decision record and an audit trail are added to your repository.')])
  +sec('Getting started','Two to three weeks from the first call to the first finished tickets.',cells([
   ('eye','We look at your systems','Free of charge. You get a fixed estimate before anything starts.'),
   ('plug','We set up in your tools','In your own Jira, GitHub, Sentry and cloud accounts. You don’t need to build anything first.'),
