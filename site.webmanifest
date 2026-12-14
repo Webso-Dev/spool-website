@@ -4,8 +4,8 @@
   "description": "Automated maintenance for the custom software your business runs on.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#151414",
-  "theme_color": "#151414",
+  "background_color": "#F2F1EE",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "assets/icon-192.png",

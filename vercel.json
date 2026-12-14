@@ -1,3 +1,11 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/features", "destination": "/what-we-maintain", "permanent": true },
+    { "source": "/compare", "destination": "/#why", "permanent": true },
+    { "source": "/contact", "destination": "/#call", "permanent": true },
+    { "source": "/about", "destination": "/", "permanent": true },
+    { "source": "/security", "destination": "/#record", "permanent": true },
+    { "source": "/cases", "destination": "/", "permanent": true }
+  ]
 }
