@@ -119,8 +119,8 @@ def page(file,title,desc,h1,lead,body,close=None):
 # ---- What we maintain
 WORK=between('<ul class="work">','</ul>'); SYSTEMS=between('<p class="systems">','</p>')
 page('what-we-maintain.html','What we maintain','The kinds of maintenance Spool takes over for custom business software. Version updates, infrastructure, APIs, security fixes, bug fixes and small improvements.',
- 'The custom systems your business runs on','The systems an outside vendor or your own team built for you and still has to keep running. Order handling, production planning, the integrations around your ERP.',
- sec('Six kinds of work','Everything that keeps a system running and up to date, short of rebuilding it.',f'<div class="scope">\n      {WORK}\n      {SYSTEMS}\n    </div>')
+ 'The custom systems your business runs on','Someone built them for you, an outside vendor or your own team, and someone still has to keep them running. Think order handling, production planning and the integrations around your ERP.',
+ sec('Six kinds of work','Everything a system needs to keep running and stay up to date. We don’t rebuild it.',f'<div class="scope">\n      {WORK}\n      {SYSTEMS}\n    </div>')
  +'\n  <section class="in">\n      '+STACK+'\n  </section>\n')
 
 # ---- How it works
@@ -137,14 +137,14 @@ page('how-it-works.html','How it works','What happens when Spool takes over the 
   ('eye','We look at your systems','Free of charge. You get a fixed estimate before anything starts.'),
   ('plug','We set up in your tools','In your own Jira, GitHub, Sentry and cloud accounts. You don’t need to build anything first.'),
   ('lock','You set the limits','You decide what goes live on its own and what waits for you.')]))
- +sec('Working with Spool','Little is needed from your side.',cells([
+ +sec('Working with Spool','You won’t need much on your side.',cells([
   ('person','One person on your side','An architect or a product owner is enough.'),
   ('stack','One queue, one owner','You never chase two organisations for one change.'),
   ('check','Every ticket finished','Each ticket we accept gets done.')])))
 
 # ---- Pricing: kept short on purpose. No figures, the page leads to the call.
 page('pricing.html','Pricing','Spool is priced on finished maintenance work, with a fixed price agreed after we look at your systems. No hourly billing.',
- 'You pay for finished work, not for hours','One fixed price for the maintenance of your systems, agreed before we start. Tell us about your systems and we will give you an estimate.',
+ 'You pay for finished work, not for hours','You get one fixed price for maintaining your systems, and we agree it before we start. Tell us what you run and we’ll give you an estimate.',
  sec('How pricing works','Every setup is different, so the price is set for yours.',cells([
   ('check','You pay for finished work','Not for hours, and not for developer-months.'),
   ('eye','We look at your systems first','Free of charge, before you commit to anything.'),
@@ -155,7 +155,7 @@ page('pricing.html','Pricing','Spool is priced on finished maintenance work, wit
       <div>
         <p class="crumb glass">Design partners</p>
         <h2>We are looking for design partners</h2>
-        <p>Spool is taking on its first customers as design partners. If your business depends on custom software, we would like to talk.</p>
+        <p>We’re taking on our first customers as design partners. If your business depends on custom software, we’d like to talk.</p>
         <a class="btn" href="#call">Become a design partner</a>
       </div>
       <ul>
