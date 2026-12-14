@@ -126,7 +126,7 @@ page('what-we-maintain.html','What we maintain','The kinds of maintenance Spool 
 # ---- How it works
 page('how-it-works.html','How it works','What happens when Spool takes over the maintenance of your custom software. How work is found, done within the limits you set, and written down.',
  'From a problem to production, without a meeting','Spool finds the maintenance work, does it, and writes down what it did. Here is what that looks like from your side.',
- slab('Six steps, the same for every change','Spool’s AI does these on its own. A person steps in only where you have said one should.',[
+ slab('Six steps, the same for every change','Spool does these on its own. A person steps in only where you have said one should.',[
   ('It finds the work','Spool watches for new versions, API changes, security vulnerabilities and errors in production. Your team can send requests too.'),
   ('It plans the change','Each ticket gets a plan before any code is written. Security vulnerabilities go to the front of the queue.'),
   ('It builds and tests','The change is made in your repository and run against your tests.'),
