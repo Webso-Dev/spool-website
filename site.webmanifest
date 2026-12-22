@@ -1,7 +1,7 @@
 {
   "name": "Spool",
   "short_name": "Spool",
-  "description": "Automated maintenance for the custom software your business runs on.",
+  "description": "Automated software development.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#F2F1EE",

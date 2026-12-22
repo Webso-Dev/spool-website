@@ -10,12 +10,12 @@
 })();
 
 
-// The hero picture: an endless list of your systems. The second row is always the one being worked on; when it is
+// The hero picture: an endless list of software work. The second row is always the one being worked on; when it is
 // done the list moves up a row, the finished one leaves at the top and a new one comes in at the bottom.
 (function(){
   var box=document.querySelector('.kept'); if(!box) return;
   var ul=box.querySelector('ul'), n=ul.children.length;
-  var items=[["Spring Boot","Version update","3.4","3.5"],["PostgreSQL","Infrastructure update","16","17"],["Supplier API","API maintenance","v2","v3"],["OpenSSL","Security fix","1 vulnerability","Patched"],["Invoice export","Bug fix","Times out","Fixed"],["Order email","Small improvement","Field requested","Live"],["Java","Version update","17","21"],["Kubernetes","Infrastructure update","1.31","1.33"],["Bank API","API maintenance","Certificate expiring","Renewed"],["Log4j","Security fix","1 vulnerability","Patched"],["Credit notes","Bug fix","Rounding error","Fixed"],["Sales report","Small improvement","Requested","Live"],[".NET","Version update","8","10"],["Redis","Infrastructure update","7.2","8.0"],["Payment gateway","API maintenance","Old endpoint","Migrated"],["Admin login","Security fix","Weak session","Hardened"],["Stock sync","Bug fix","Duplicates","Fixed"],["Delivery note","Small improvement","Column requested","Live"],["Angular","Version update","18","20"],["Docker base image","Infrastructure update","Outdated","Current"],["Tax authority API","API maintenance","Schema change","Adapted"],["jQuery","Security fix","2 vulnerabilities","Patched"],["PDF invoices","Bug fix","Wrong totals","Fixed"],["Price rule","Small improvement","Change requested","Live"],["PHP","Version update","8.2","8.4"],["TLS certificate","Infrastructure update","Expires in 9 days","Renewed"],["Carrier API","API maintenance","v1 retiring","On v2"],["Password reset","Security fix","Token reuse","Fixed"],["Nightly import","Bug fix","Fails on Sundays","Fixed"],["Customer export","Small improvement","CSV requested","Live"],["Hibernate","Version update","6.4","6.6"],["Oracle Database","Infrastructure update","19c","23ai"]];
+  var items=[["Customer portal","New feature","Planned","Live"],["Search","Improvement","Requested","Live"],["Payments","Integration","Not connected","Connected"],["Sign in","Testing","Untested","Tested"],["Order form","Bug fix","Reported","Fixed"],["Dashboard","New feature","Idea","Live"],["Mobile app","New application","Planned","Released"],["Calendar","Integration","Not connected","Connected"],["Checkout","Testing","Untested","Tested"],["Notifications","New feature","Requested","Live"],["Internal tool","New application","Idea","Released"],["File upload","Bug fix","Reported","Fixed"],["Reports","Improvement","Requested","Live"],["Booking page","New feature","Planned","Live"],["Email","Integration","Not connected","Connected"],["Settings","Improvement","Requested","Live"]];
   ul.firstElementChild.className='ok';
   if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   function add(){var d=items[n++%items.length], li=ul.firstElementChild.cloneNode(true), t=li.querySelectorAll('.roll span');
@@ -75,9 +75,9 @@
 (function(){
   var box=document.querySelector('[data-quiz]'); if(!box) return;
   var Q=[
-    {k:'Maintained by',q:'Who maintains your custom software today?',a:['An outside vendor','Our own developers','A mix of both','Nobody, really']},
-    {k:'Systems',q:'How many systems are we talking about?',a:['One','Two to five','More than five','Not sure yet']},
-    {k:'Biggest problem',q:'What bothers you most about it?',a:['It costs too much','Changes take too long','We depend on one vendor or person','Updates and security fall behind'],other:'Or say it in your own words'}
+    {k:'Looking for',q:'What do you need help with?',a:['Building something new','Adding to what we have','Fixing or improving software','Not sure yet']},
+    {k:'Developed by',q:'Who develops your software today?',a:['Our own developers','An outside partner','A mix of both','Nobody yet']},
+    {k:'Biggest problem',q:'What gets in the way most?',a:['It takes too long','It costs too much','Not enough people','Hard to know where to start'],other:'Or say it in your own words'}
   ];
   var ans=[], busy=false, still=matchMedia('(prefers-reduced-motion:reduce)').matches;
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
